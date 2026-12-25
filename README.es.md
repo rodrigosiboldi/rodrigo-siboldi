@@ -7,7 +7,7 @@ Soy ingeniero de IA y desarrollador de software argentino radicado en España. M
 ## Tres resultados que podés comprobar
 
 - **Stockfish** incorporó mi corrección en C++ para evitar un desbordamiento en `check_time()` con límites de búsqueda muy altos. [Commit oficial](https://github.com/official-stockfish/Stockfish/commit/2c1bfa0199173275dbe3038819dc0fa609887667) · [Lista de autores](https://github.com/official-stockfish/Stockfish/blob/2c1bfa0199173275dbe3038819dc0fa609887667/AUTHORS#L258)
-- **24 récords de empaquetamiento mejorados**, 22 de otros autores y dos propios. El Packing Center de Erich Friedman me acredita 164 soluciones en seis categorías. [Visor de geometría](https://rodrigosiboldi.com/octaedros.html) · [Datos y verificador](https://github.com/rodrigosiboldi/octahedra-in-cubes/blob/main/README.es.md)
+- **24 récords de empaquetamiento mejorados**, 22 de otros autores y dos propios. El Packing Center de Erich Friedman publicó 164 soluciones mías en seis categorías en diciembre de 2026. [Visor de geometría](https://rodrigosiboldi.com/octaedros.html) · [Datos y verificador](https://github.com/rodrigosiboldi/octahedra-in-cubes/blob/main/README.es.md)
 - **7.061 mediciones de pH** de aguas subterráneas en 20 países africanos, reunidas con sus coordenadas, fuentes y licencias. [Zenodo](https://doi.org/10.5281/zenodo.25573559) · [Repositorio](https://github.com/rodrigosiboldi/africa-groundwater-ph)
 
 ## Reconstrucción digital y simulación

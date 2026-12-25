@@ -7,7 +7,7 @@ I’m an Argentine AI engineer and software developer based in Spain. I work on 
 ## Three results you can check
 
 - **Stockfish** incorporated my C++ fix for an overflow in `check_time()` at very high node limits. [Official commit](https://github.com/official-stockfish/Stockfish/commit/2c1bfa0199173275dbe3038819dc0fa609887667) · [Authors list](https://github.com/official-stockfish/Stockfish/blob/2c1bfa0199173275dbe3038819dc0fa609887667/AUTHORS#L258)
-- **24 packing records improved**, including 22 by other authors and two of my own. Erich Friedman’s Packing Center credits me with 164 solutions across six categories. [Geometry viewer](https://rodrigosiboldi.com/octahedra.html) · [Data and verifier](https://github.com/rodrigosiboldi/octahedra-in-cubes)
+- **24 packing records improved**, including 22 by other authors and two of my own. Erich Friedman’s Packing Center published 164 of my solutions across six categories in December 2026. [Geometry viewer](https://rodrigosiboldi.com/octahedra.html) · [Data and verifier](https://github.com/rodrigosiboldi/octahedra-in-cubes)
 - **7,061 groundwater pH measurements** from 20 African countries, compiled with coordinates, sources and licences. [Zenodo](https://doi.org/10.5281/zenodo.25573559) · [Repository](https://github.com/rodrigosiboldi/africa-groundwater-ph)
 
 ## Digital reconstruction and simulation
